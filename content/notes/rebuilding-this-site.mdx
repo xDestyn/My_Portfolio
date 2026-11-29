@@ -1,0 +1,30 @@
+---
+title: 'Rebuilding this site in Next.js'
+date: '2026-11-28'
+category: 'Build'
+tags: ['nextjs', 'design', 'portfolio']
+excerpt: 'From a vibes-first terminal site to a tile grid that shows what I have actually shipped, without losing the terminal.'
+---
+
+My first version of this site was all atmosphere: a big gradient headline, a command palette, and not much about what I've built. This rewrite fixes that.
+
+## What changed
+
+- **Next.js + TypeScript,** the same stack as [Glow by Omar](/projects/glow-by-omar). Server rendering gives proper link previews when the site is shared on LinkedIn.
+- **A tile-grid homepage** that shows the facts first: role, impact numbers, projects, and the homelab.
+- **Two ways to get around:**
+  - **⌘K** opens a fuzzy-search palette for everyone.
+  - **`** (backtick) drops down a real terminal for the curious. Try `neofetch`.
+
+## The terminal persists across tabs
+
+The terminal's history and output are saved in `localStorage` and broadcast over a `BroadcastChannel`. Run a command in one tab and it appears in every other open tab, and it's still there after a reload.
+
+```ts
+const channel = new BroadcastChannel('omar-terminal')
+channel.onmessage = (e) => setSession(e.data) // other tabs stay in sync
+```
+
+## Next
+
+A live homelab tile once my NAS is online. Follow along on the [homelab page](/homelab).

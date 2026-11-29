@@ -1,0 +1,32 @@
+---
+title: 'Homelab #1: I ordered a NAS'
+date: '2026-11-28'
+category: 'Build'
+tags: ['homelab', 'nas', 'self-hosting']
+excerpt: 'A UGREEN DXP4800 is on the way. The plan: self-host n8n, run a media server, and stop renting software I can run myself.'
+---
+
+I just ordered a **UGREEN NASync DXP4800**, a 4-bay NAS. This is the first post in a build log as I turn it into a home server.
+
+## Why
+
+- **Subscriptions add up.** I pay for n8n Cloud to run automations like my [AI email triage](/projects/ai-email-triage). n8n is open source and runs fine in Docker.
+- **Media is scattered.** I want one library that streams to every screen in the house.
+- **Photography needs storage.** RAW files from [Glow by Omar](/projects/glow-by-omar) shoots need a real home and a real backup plan.
+- **I like owning the stack.** I run production on Kubernetes all day. Running my own small cluster of services at home is the fun version.
+
+## The plan
+
+1. **Hardware:** choose drives, a RAID level, and a UPS.
+2. **Foundation:** Docker, private remote access with Tailscale, monitoring, and backups.
+3. **Migrate n8n:** export workflows from n8n Cloud, self-host them, then cancel the subscription.
+4. **Media server:** I'm still deciding between Jellyfin and Plex.
+5. **Go live:** publish a sanitized status feed so the [homelab page](/homelab) on this site shows real uptime.
+
+## Open questions
+
+- Which drives, and how much redundancy is worth it for a home setup?
+- Jellyfin or Plex?
+- How do I expose a status feed without exposing the box? (Current idea: an n8n webhook behind a Cloudflare Tunnel that only returns whitelisted fields.)
+
+Next post: unboxing and storage setup.
