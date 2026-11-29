@@ -29,3 +29,5 @@ yarn.lock
 coverage
 *.min.js
 *.min.css
+.next
+package-lock.json

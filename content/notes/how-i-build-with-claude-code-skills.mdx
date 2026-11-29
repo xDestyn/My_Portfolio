@@ -1,0 +1,34 @@
+---
+title: 'How I build with Claude Code skills'
+date: '2026-11-20'
+category: 'Learn'
+tags: ['ai', 'claude-code', 'workflow']
+excerpt: 'AI agents are only as good as their context. Skills are how I stop re-explaining my job to them every session.'
+---
+
+I work AI-first. Agents handle implementation, refactoring, and tests. I own the system design, the specs, and the code review. What makes this work isn't a better prompt. It's **context that persists**.
+
+## What a skill is
+
+A Claude Code skill is a small, versioned instruction file, plus any scripts it needs, that teaches the agent how to do one repeatable job well. You write it once and reuse it every session.
+
+## Skills I rely on
+
+**At work**
+
+- **Jira story creation** from team templates, so tickets come out consistent and complete in seconds.
+- **End-to-end story implementation:** spec → code → tests, which then lands on my desk for review.
+- **Kubernetes troubleshooting:** a runbook the agent can walk through step by step.
+
+**On my own projects**
+
+- **proof-previews:** finds the photos I flagged as Picks in Lightroom and exports resized, compressed client proofs into the shoot folder.
+- **code-sync:** fetches every repo in `~/Code`, fast-forwards base branches, and flags anything unpushed or diverged.
+
+## What I've learned
+
+1. **Write down the conventions you'd tell a new teammate.** That's most of what a skill needs.
+2. **Keep the human checkpoints.** Design and review stay with me, and that's why throughput goes up without quality going down.
+3. **Small and specific beats clever.** One skill per job.
+
+I presented these practices org-wide after piloting Cursor before it rolled out. The short version: treat context like code.
